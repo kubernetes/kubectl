@@ -30,16 +30,16 @@ require (
 	golang.org/x/sys v0.49.0
 	golang.org/x/text v0.43.0
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
-	k8s.io/api v0.0.0-20261119001623-0ec064518c20
-	k8s.io/apimachinery v0.0.0-20261205063337-a566a3a439e7
-	k8s.io/cli-runtime v0.0.0-20261205081615-9a96151d1f92
-	k8s.io/client-go v0.0.0-20261119002153-e4d1be6f29db
-	k8s.io/component-base v0.0.0-20261205071130-367b67930192
-	k8s.io/component-helpers v0.0.0-20261118202914-e4e0a920555b
+	k8s.io/api v0.38.0-rc.0
+	k8s.io/apimachinery v0.38.0-rc.0
+	k8s.io/cli-runtime v0.38.0-rc.0
+	k8s.io/client-go v0.38.0-rc.0
+	k8s.io/component-base v0.38.0-rc.0
+	k8s.io/component-helpers v0.38.0-rc.0
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
-	k8s.io/metrics v0.0.0-20261205081206-c3b026274ecd
-	k8s.io/streaming v0.0.0-20261205062653-0831821d2ac1
+	k8s.io/metrics v0.38.0-rc.0
+	k8s.io/streaming v0.38.0-rc.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
 	sigs.k8s.io/kustomize/kustomize/v5 v5.8.3
@@ -90,7 +90,3 @@ require (
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	sigs.k8s.io/kustomize/api v0.21.3 // indirect
 )
-
-replace k8s.io/code-generator => k8s.io/code-generator v0.0.0-20261109125723-99f5a1a522a4
-
-replace k8s.io/ktesting => k8s.io/ktesting v0.0.0-20261117202554-b7616fe33451
