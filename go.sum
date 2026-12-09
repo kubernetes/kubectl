@@ -180,8 +180,8 @@ k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539 h1:wSY6XjzYn/HBszIT3cbqcv
 k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539/go.mod h1:WMZC8mcvUU57nTfDGof7FK8Ks+iY1uIz5r9MO9vemzY=
 k8s.io/cli-runtime v0.0.0-20261209004824-8c79e18f7e29 h1:7NGjdHhU+fZ1kyAB0STVn22AqX0HsItG1B/BdXNsUUo=
 k8s.io/cli-runtime v0.0.0-20261209004824-8c79e18f7e29/go.mod h1:9rSQ2AF4tHezjghRgBLGX2lXOvIGL2/BZtGH63lOUgg=
-k8s.io/client-go v0.0.0-20261208214400-164b198e2d65 h1:WuFMhdC/KdLIjC4naw1GXvNXXtPkdF+RFtODo44OPsg=
-k8s.io/client-go v0.0.0-20261208214400-164b198e2d65/go.mod h1:yZ4QQFbuil/Ks7BO4l0Aes2+iIIhqo3QjueF07qrDv0=
+k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88 h1:Kcl+zWAKb2Tu4090+oHZ8wMtExGLaKkPL8cSDwj9hDQ=
+k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88/go.mod h1:yZ4QQFbuil/Ks7BO4l0Aes2+iIIhqo3QjueF07qrDv0=
 k8s.io/component-base v0.0.0-20261208225412-e4ce34760240 h1:0mWYuiNmwgfohqGyds9wW1rKTj4WcVUjDnvfF5ymkBM=
 k8s.io/component-base v0.0.0-20261208225412-e4ce34760240/go.mod h1:VhqXrzg1p4+wVguwMiVRRlUEooYarOdniGCgT64pZQU=
 k8s.io/component-helpers v0.0.0-20261208230242-099a813adf11 h1:mB9OAQBV2lqco7i+yBxqvBM0/OuqTfZ1hkJcJnw4yR4=

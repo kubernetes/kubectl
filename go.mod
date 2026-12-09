@@ -33,7 +33,7 @@ require (
 	k8s.io/api v0.0.0-20261208212703-2a1df66fd425
 	k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539
 	k8s.io/cli-runtime v0.0.0-20261209004824-8c79e18f7e29
-	k8s.io/client-go v0.0.0-20261208214400-164b198e2d65
+	k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88
 	k8s.io/component-base v0.0.0-20261208225412-e4ce34760240
 	k8s.io/component-helpers v0.0.0-20261208230242-099a813adf11
 	k8s.io/klog/v2 v2.140.0
