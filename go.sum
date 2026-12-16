@@ -184,8 +184,8 @@ k8s.io/client-go v0.0.0-20261216214936-1282b685441d h1:h6HDKOAqet55RJxMBcOJAhRy9
 k8s.io/client-go v0.0.0-20261216214936-1282b685441d/go.mod h1:2TiTSatSDZJphGULUp/MlwlsdHTx7hBEutahUgLzlzE=
 k8s.io/component-base v0.0.0-20261216220529-87e4c359048f h1:CGFS09cNSmmjnY7uKG245zvyUBfN14qteQ5CAIaF/oM=
 k8s.io/component-base v0.0.0-20261216220529-87e4c359048f/go.mod h1:BHHg/3PtvdvKqEZwS8UxzjA3ORTJDOeNIAdjvv0kZE4=
-k8s.io/component-helpers v0.0.0-20261216220756-4346599017be h1:sBbw5W/L+S3h3IneDbqb34/qSFPVW+My7Cc4F5NM4sk=
-k8s.io/component-helpers v0.0.0-20261216220756-4346599017be/go.mod h1:RQA2Y2F8IHzOPDNrWT1M9AXx+OwGFRDSZP3EOcW3G0c=
+k8s.io/component-helpers v0.0.0-20261217020547-5c722a1534e5 h1:x4cVorq3vGgwUwDeSlSS8nR/YhmhlyL1PI+F2ivJLwM=
+k8s.io/component-helpers v0.0.0-20261217020547-5c722a1534e5/go.mod h1:tPQ/7+ecO+Mg9O+3lcqUg4Wg18CAW3oLVm/wZtAWv6I=
 k8s.io/klog/v2 v2.140.0 h1:Tf+J3AH7xnUzZyVVXhTgGhEKnFqye14aadWv7bzXdzc=
 k8s.io/klog/v2 v2.140.0/go.mod h1:o+/RWfJ6PwpnFn7OyAG3QnO47BFsymfEfrz6XyYSSp0=
 k8s.io/ktesting v0.0.0-20261216213341-1a4b463dc2cc h1:vzJOd7xWyT8YSjMAYxu1ieVwJh50X2BDKn2PlNHCxr0=

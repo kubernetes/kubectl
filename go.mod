@@ -35,7 +35,7 @@ require (
 	k8s.io/cli-runtime v0.0.0-20261216224456-f44bf12752f8
 	k8s.io/client-go v0.0.0-20261216214936-1282b685441d
 	k8s.io/component-base v0.0.0-20261216220529-87e4c359048f
-	k8s.io/component-helpers v0.0.0-20261216220756-4346599017be
+	k8s.io/component-helpers v0.0.0-20261217020547-5c722a1534e5
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
 	k8s.io/metrics v0.0.0-20261216224216-39887e2dff2a
