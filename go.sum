@@ -184,12 +184,12 @@ k8s.io/client-go v0.0.0-20261216214936-1282b685441d h1:h6HDKOAqet55RJxMBcOJAhRy9
 k8s.io/client-go v0.0.0-20261216214936-1282b685441d/go.mod h1:2TiTSatSDZJphGULUp/MlwlsdHTx7hBEutahUgLzlzE=
 k8s.io/component-base v0.0.0-20261216220527-abf72a6738a3 h1:xd5h3Gx9LUOiCk06zZoAZyh/sJnRceurwtfr34dRimE=
 k8s.io/component-base v0.0.0-20261216220527-abf72a6738a3/go.mod h1:Wgwt0qmM77bVKQCHj+g4nq0lbDz/n3PlDqee0MFnxRQ=
-k8s.io/component-helpers v0.0.0-20261216220754-9eed41f11761 h1:asZI8vP9vUwUbg1jzXLC0wG52/9Wdd4TCwAN9O9hAMo=
-k8s.io/component-helpers v0.0.0-20261216220754-9eed41f11761/go.mod h1:gBLaPCvPuJlGSSIXPP+hDb/7Q2czG2wMjsEXvt5mlpE=
+k8s.io/component-helpers v0.0.0-20261216220756-4346599017be h1:sBbw5W/L+S3h3IneDbqb34/qSFPVW+My7Cc4F5NM4sk=
+k8s.io/component-helpers v0.0.0-20261216220756-4346599017be/go.mod h1:RQA2Y2F8IHzOPDNrWT1M9AXx+OwGFRDSZP3EOcW3G0c=
 k8s.io/klog/v2 v2.140.0 h1:Tf+J3AH7xnUzZyVVXhTgGhEKnFqye14aadWv7bzXdzc=
 k8s.io/klog/v2 v2.140.0/go.mod h1:o+/RWfJ6PwpnFn7OyAG3QnO47BFsymfEfrz6XyYSSp0=
-k8s.io/ktesting v0.0.0-20261216213340-9f8bc4d86984 h1:goSmGeLSWBR+0y5GCaRaQmjFVTVcsBAMvk+f8a9dsuE=
-k8s.io/ktesting v0.0.0-20261216213340-9f8bc4d86984/go.mod h1:ETttT05ehIuxVU4ZxrCEHjxeSlXXGskzBRUcRp+5790=
+k8s.io/ktesting v0.0.0-20261216213341-1a4b463dc2cc h1:vzJOd7xWyT8YSjMAYxu1ieVwJh50X2BDKn2PlNHCxr0=
+k8s.io/ktesting v0.0.0-20261216213341-1a4b463dc2cc/go.mod h1:ETttT05ehIuxVU4ZxrCEHjxeSlXXGskzBRUcRp+5790=
 k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603 h1:9zl8YVFBvuURO1ZrSa1SFWyfbnzyll2ivV163KCkRs0=
 k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603/go.mod h1:ijAJHxCK/9OftZdcKwI5BHyIeRUeoKe1ldIyM4JHMts=
 k8s.io/metrics v0.0.0-20261216224216-39887e2dff2a h1:lzDi6yWEvA6U8lJcUJdZ73hqEnJjp56/2q+b49zVi2g=
