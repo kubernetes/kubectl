@@ -30,16 +30,16 @@ require (
 	golang.org/x/sys v0.50.0
 	golang.org/x/text v0.44.0
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
-	k8s.io/api v0.0.0
-	k8s.io/apimachinery v0.0.0
-	k8s.io/cli-runtime v0.0.0
-	k8s.io/client-go v0.0.0
-	k8s.io/component-base v0.0.0
-	k8s.io/component-helpers v0.0.0
+	k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe
+	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06
+	k8s.io/cli-runtime v0.0.0-20261216224456-f44bf12752f8
+	k8s.io/client-go v0.0.0-20261217014906-077f30143b2f
+	k8s.io/component-base v0.0.0-20261217175546-91af33a21da2
+	k8s.io/component-helpers v0.0.0-20261217020552-326244014fae
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
-	k8s.io/metrics v0.0.0
-	k8s.io/streaming v0.0.0
+	k8s.io/metrics v0.0.0-20261216224216-39887e2dff2a
+	k8s.io/streaming v0.0.0-20261216213504-7654555488d6
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
 	sigs.k8s.io/kustomize/kustomize/v5 v5.8.3
@@ -89,17 +89,4 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	sigs.k8s.io/kustomize/api v0.21.3 // indirect
-)
-
-replace (
-	k8s.io/api => ../api
-	k8s.io/apimachinery => ../apimachinery
-	k8s.io/cli-runtime => ../cli-runtime
-	k8s.io/client-go => ../client-go
-	k8s.io/code-generator => ../code-generator
-	k8s.io/component-base => ../component-base
-	k8s.io/component-helpers => ../component-helpers
-	k8s.io/ktesting => ../ktesting
-	k8s.io/metrics => ../metrics
-	k8s.io/streaming => ../streaming
 )
