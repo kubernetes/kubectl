@@ -30,12 +30,12 @@ require (
 	golang.org/x/sys v0.50.0
 	golang.org/x/text v0.44.0
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
-	k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe
+	k8s.io/api v0.0.0-20261217214312-1677a6978b69
 	k8s.io/apimachinery v0.0.0-20261217162406-2f186e6d462f
 	k8s.io/cli-runtime v0.0.0-20261216224456-f44bf12752f8
-	k8s.io/client-go v0.0.0-20261217014906-077f30143b2f
-	k8s.io/component-base v0.0.0-20261217175546-91af33a21da2
-	k8s.io/component-helpers v0.0.0-20261217020552-326244014fae
+	k8s.io/client-go v0.0.0-20261219054911-f9ec621a8f6a
+	k8s.io/component-base v0.0.0-20261221094156-76aeb5074520
+	k8s.io/component-helpers v0.0.0-20261217215809-8cb7af5a3c14
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
 	k8s.io/metrics v0.0.0-20261216224216-39887e2dff2a
